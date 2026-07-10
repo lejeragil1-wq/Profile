@@ -1,0 +1,78 @@
+--- SMTP send: 2026-07-02 12:46:02 ---
+Recipient: Gil Angelo S. Lejera <lejeragil@gmail.com>
+S: 220 smtp.gmail.com ESMTP d2e1a72fcca58-847cb9a6e06sm1298638b3a.48 - gsmtp
+S: 250-smtp.gmail.com at your service, [103.91.141.128]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+S: 220 2.0.0 Ready to start TLS
+S: 250-smtp.gmail.com at your service, [103.91.141.128]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+S: 334 VXNlcm5hbWU6
+S: 334 UGFzc3dvcmQ6
+S: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-847cb9a6e06sm1298638b3a.48 - gsmtp
+ERROR: auth failed
+
+--- SMTP send: 2026-07-02 12:51:35 ---
+Recipient: lejera <lejeragil@gmail.com>
+S: 220 smtp.gmail.com ESMTP d9443c01a7336-2ca9a9e9792sm13070595ad.58 - gsmtp
+S: 250-smtp.gmail.com at your service, [103.91.141.128]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+S: 220 2.0.0 Ready to start TLS
+S: 250-smtp.gmail.com at your service, [103.91.141.128]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+S: 334 VXNlcm5hbWU6
+S: 334 UGFzc3dvcmQ6
+S: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2ca9a9e9792sm13070595ad.58 - gsmtp
+ERROR: auth failed
+
+--- SMTP send: 2026-07-10 05:43:13 ---
+Recipient: Gil Lejera <lejeragil@gmail.com>
+S: 220 smtp.gmail.com ESMTP d9443c01a7336-2ccc9d1e284sm54294915ad.40 - gsmtp
+S: 250-smtp.gmail.com at your service, [103.91.141.128]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+S: 220 2.0.0 Ready to start TLS
+S: 250-smtp.gmail.com at your service, [103.91.141.128]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+S: 334 VXNlcm5hbWU6
+S: 334 UGFzc3dvcmQ6
+S: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2ccc9d1e284sm54294915ad.40 - gsmtp
+ERROR: auth failed
+

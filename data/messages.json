@@ -1,0 +1,114 @@
+[
+    {
+        "id": 1,
+        "name": "John Test",
+        "email": "john@example.com",
+        "message": "This is a test message to verify the database is working!",
+        "submitted_at": "2026-07-02 12:00:28"
+    },
+    {
+        "id": 2,
+        "name": "GIL ANGELO LEJERA",
+        "email": "Lejeragil@gmail.com",
+        "message": "thank you",
+        "submitted_at": "2026-07-02 12:17:30"
+    },
+    {
+        "id": 3,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "sadsasadsada",
+        "submitted_at": "2026-07-02 12:17:43"
+    },
+    {
+        "id": 4,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "sadsasadsada",
+        "submitted_at": "2026-07-02 12:17:46"
+    },
+    {
+        "id": 5,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "sadsasadsada",
+        "submitted_at": "2026-07-02 12:17:48"
+    },
+    {
+        "id": 6,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "sadsasadsada",
+        "submitted_at": "2026-07-02 12:17:51"
+    },
+    {
+        "id": 7,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "test",
+        "submitted_at": "2026-07-02 12:20:15"
+    },
+    {
+        "id": 8,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "test",
+        "submitted_at": "2026-07-02 12:25:53"
+    },
+    {
+        "id": 9,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "test",
+        "submitted_at": "2026-07-02 12:37:01"
+    },
+    {
+        "id": 10,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "test",
+        "submitted_at": "2026-07-02 12:37:19"
+    },
+    {
+        "id": 11,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "test",
+        "submitted_at": "2026-07-02 12:37:38"
+    },
+    {
+        "id": 12,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "test",
+        "submitted_at": "2026-07-02 12:41:22"
+    },
+    {
+        "id": 13,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil1@gmail.com",
+        "message": "test",
+        "submitted_at": "2026-07-02 12:42:56"
+    },
+    {
+        "id": 14,
+        "name": "Gil Angelo S. Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "test",
+        "submitted_at": "2026-07-02 12:46:02"
+    },
+    {
+        "id": 15,
+        "name": "lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "test",
+        "submitted_at": "2026-07-02 12:51:35"
+    },
+    {
+        "id": 16,
+        "name": "Gil Lejera",
+        "email": "lejeragil@gmail.com",
+        "message": "test",
+        "submitted_at": "2026-07-10 05:43:13"
+    }
+]
